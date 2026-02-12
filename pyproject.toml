@@ -1,0 +1,14 @@
+[project]
+name = "claude-session-delete"
+version = "0.1.0"
+description = "CLI tool to manage and delete Claude Code sessions"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+claude-session = "claude_session_manager.cli:main"
+cs = "claude_session_manager.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
